@@ -6,6 +6,14 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-08
+
+A patch release with dependency updates.
+
+### Changed
+- Dependencies updated, including Sentry, React Router and development tools.
+- nginx updated to 1.31.
+
 ## [1.0.0] - 2026-11-18
 
 The first public release.
@@ -20,5 +28,6 @@ The first public release.
 - Docker image with nginx, security headers, compression and caching, optional Sentry.
 - `npm run strip` to remove the unused modules and `npm run upgrade` to take new releases.
 
-[Unreleased]: https://github.com/osnova-kit/osnova_frontend/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/osnova-kit/osnova_frontend/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/osnova-kit/osnova_frontend/releases/tag/v1.0.1
 [1.0.0]: https://github.com/osnova-kit/osnova_frontend/releases/tag/v1.0.0
